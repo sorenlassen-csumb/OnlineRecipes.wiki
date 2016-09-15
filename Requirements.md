@@ -1,5 +1,7 @@
 # Requirements
 
+The following requirements and brief use cases document the requirements for midpoint milestone functionality described in the [[Project-Proposal]].
+
 Requirements table in the format of Table 2-1 in [Marsic's book](http://www.ece.rutgers.edu/~marsic/books/SE/):
 <table>
 <tr><th>Id</th><th>Prio</th><th>Requirement</th></tr>
